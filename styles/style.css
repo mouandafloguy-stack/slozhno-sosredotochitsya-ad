@@ -1,5 +1,121 @@
-/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
+/* Основные стили проекта */
 
 .page {
-  /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  font-family: 'IBM Plex mono', monospace;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  min-inline-size: 375px;
+  max-inline-size: 1440px;
+  margin: 0 auto;
+}
+
+/* Шапка */
+.header {
+  min-height: 100vh;
+  padding: 20px;
+  background-image: var(--header-bg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.header__theme-menu {
+  align-self: flex-end;
+}
+
+.header__theme-menu-list {
+  display: flex;
+  gap: 10px;
+}
+
+.header__theme-menu-button {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-color);
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.header__theme-menu-button_active {
+  border: 1px solid var(--text-color);
+  pointer-events: none;
+}
+
+.header__title {
+  font-size: var(--header-title-size);
+  color: var(--title-color);
+  text-shadow: 4px 4px 0 var(--accent-color);
+  font-family: inherit;
+}
+
+.header__subtitle {
+  font-size: var(--text-size);
+  background-color: var(--accent-color);
+  color: var(--bg-color);
+  padding: 10px;
+  align-self: flex-end;
+  max-width: 50%;
+  font-family: inherit;
+}
+
+/* Контент */
+.main {
+  padding: 40px 20px;
+}
+
+.section {
+  margin-bottom: 40px;
+}
+
+.section__title {
+  font-size: var(--section-title-size);
+  color: var(--accent-color);
+  margin-bottom: 20px;
+  font-family: inherit;
+}
+
+.section__content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.section__text {
+  font-size: var(--text-size);
+  line-height: 1.5;
+  font-family: inherit;
+}
+
+.section__images {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.section__image {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Подвал */
+.footer {
+  padding: 20px;
+  text-align: center;
+}
+
+.footer__text {
+  font-size: var(--text-size);
+  font-family: inherit;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .header__title {
+    font-size: 60px;
+  }
+  .header__subtitle {
+    max-width: 100%;
+  }
 }

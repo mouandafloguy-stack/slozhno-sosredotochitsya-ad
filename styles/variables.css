@@ -1,4 +1,13 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root {
+  /* Светлая тема (по умолчанию) */
+  --bg-color: #fff;
+  --text-color: #000;
+  --accent-color: #ff0070; /* Розовый акцент */
+  --title-color: #db00ff; /* Фиолетовый заголовок */
+  --header-bg: url('../images/cover-light.jpg');
+  
+  /* Размеры */
+  --header-title-size: 100px;
+  --section-title-size: 30px;
+  --text-size: 18px;
+}

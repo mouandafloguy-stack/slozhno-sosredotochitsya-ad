@@ -1,40 +1,80 @@
 <!DOCTYPE html>
-<html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Сложно сосредоточиться</title>
-    <script src="./scripts/script.js"></script>
-  </head>
-  <body class="page">
-    <header class="header decorated-zone">
-      <nav class="header__theme-menu">
-        <ul class="header__theme-menu-list">
-          <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_light"
-            >
-              День
-            </button>
-          </li>
-          <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
-              disabled
-            >
-              Авто
-            </button>
-          </li>
-          <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_dark"
-            >
-              Неон
-            </button>
-          </li>
-        </ul>
-      </nav>
-    </header>
-  </body>
+<html lang="ru" class="page">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Сложно сосредоточиться</title>
+  
+  <!-- Подключение шрифтов -->
+  <link rel="stylesheet" href="./fonts/fonts.css" />
+  
+  <!-- Подключение стилей -->
+  <link rel="stylesheet" href="./styles/globals.css" />
+  <link rel="stylesheet" href="./styles/variables.css" />
+  <link rel="stylesheet" href="./styles/style.css" />
+  <link rel="stylesheet" href="./styles/light.css" />
+  <link rel="stylesheet" href="./styles/dark.css" />
+  
+  <!-- Скрипт -->
+  <script src="./scripts/script.js" defer></script>
+</head>
+<body>
+  <header class="header decorated-zone">
+    <nav class="header__theme-menu">
+      <ul class="header__theme-menu-list">
+        <li class="header__theme-menu-item">
+          <button class="header__theme-menu-button header__theme-menu-button_type_light">День</button>
+        </li>
+        <li class="header__theme-menu-item">
+          <button class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto" disabled>Авто</button>
+        </li>
+        <li class="header__theme-menu-item">
+          <button class="header__theme-menu-button header__theme-menu-button_type_dark">Неон</button>
+        </li>
+      </ul>
+    </nav>
+    <h1 class="header__title">Сложно сосредоточиться</h1>
+    <p class="header__subtitle">Это правда. Но это не значит, что с этим нельзя ничего сделать.</p>
+  </header>
+
+  <main class="main">
+    <section class="section">
+      <h2 class="section__title">Почему это происходит?</h2>
+      <div class="section__content">
+        <p class="section__text">Наш мозг не приспособлен к постоянному потоку информации. Мы живем в мире, где нас постоянно отвлекают: уведомления, социальные сети, новости. Это приводит к тому, что мы не можем сосредоточиться на одной задаче.</p>
+        <p class="section__text">Еще одна причина — многозадачность. Когда мы пытаемся делать несколько дел одновременно, наш мозг переключается между ними, и это отнимает много энергии.</p>
+        
+        <div class="section__images">
+          <img src="./images/sunset.png" alt="Закат" class="section__image" />
+          <img src="./images/ice-cream.png" alt="Мороженое" class="section__image" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section__title">Что делать?</h2>
+      <div class="section__content">
+        <p class="section__text">Попробуйте технику «Помодоро»: 25 минут работы, 5 минут отдыха. Это помогает мозгу сосредоточиться на одной задаче.</p>
+        <p class="section__text">Уберите телефон в другую комнату. Отключите уведомления. Создайте для себя комфортное рабочее место.</p>
+        
+        <div class="section__images">
+          <img src="./images/street.png" alt="Улица" class="section__image" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section__title">А что дальше?</h2>
+      <div class="section__content">
+        <p class="section__text">Помните, что сосредоточиться — это навык, который можно тренировать. Начните с малого: 5 минут работы без отвлечений, потом 10, потом 15. Постепенно вы сможете работать дольше.</p>
+        <p class="section__text">Не ругайте себя, если что-то не получается. Это нормально. Главное — не сдаваться.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__text">© 2024. Проект «Сложно сосредоточиться»</p>
+  </footer>
+</body>
 </html>
